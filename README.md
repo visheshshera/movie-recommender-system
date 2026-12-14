@@ -58,6 +58,8 @@ TMDB Movies + Credits
           ↓
     Feature Engineering
           ↓
+         EDA
+          ↓
    Create Movie Tags
           ↓
        TF-IDF
@@ -138,12 +140,6 @@ recommend("Superman")
 
 returns movies with similar metadata to the selected movie.
 
-## 📈 Evaluation
-
-Since this is a **content-based recommender** and the dataset does not contain user preference/rating interactions, evaluation is based on recommendation relevance rather than rating prediction.
-
-A small manually curated evaluation set can be used with **Precision@K** to measure how many of the recommended movies are considered relevant.
-
 Example:
 
 ```text
@@ -208,8 +204,7 @@ movie-recommender/
 │
 ├── data/
 │   ├── tmdb_5000_movies.csv
-│   ├── tmdb_5000_credits.csv
-│   └── data.csv
+│   └── tmdb_5000_credits.csv
 │
 ├── models/
 │   ├── similarity.pkl
@@ -219,7 +214,7 @@ movie-recommender/
 │   └── recommendation.ipynb
 │
 ├── requirements.txt
-├── .env
+├── .env.example
 └── README.md
 ```
 
@@ -228,8 +223,8 @@ movie-recommender/
 Clone the repository:
 
 ```bash
-git clone <your-repository-url>
-cd movie-recommender
+git clone https://github.com/visheshshera/movie-recommender-system
+cd movie-recommender-system
 ```
 
 Install dependencies:
@@ -259,7 +254,6 @@ Possible improvements include:
 - Build a hybrid recommendation system
 - Improve recommendation evaluation using user interaction data
 - Add movie search instead of only a dropdown
-- Deploy the application online
 
 ## 👨‍💻 Project Summary
 
